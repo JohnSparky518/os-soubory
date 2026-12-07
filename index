@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Název stránky</title>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Hlavní nadpis</h1>
+      <section>
+        <h2>Podkapitola</h2>
+        <p>Text obsahu...</p>
+      </section>
+    </article>
+
+    <aside>
+      <p>Související nebo boční obsah</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Patička webu</p>
+  </footer>
+
+</body>
+</html>
